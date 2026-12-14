@@ -4,14 +4,14 @@ Game Blackjack sederhana yang dimainkan lewat terminal dan ditulis dalam bahasa 
 
 ## Cara main
 
-- Kamu bermain melawan dealer.
+- Bermain melawan dealer.
 - Satu dek berisi 52 kartu dan diacak setiap ronde.
 - Pilih Hit untuk mengambil kartu atau Stand untuk berhenti.
 - Ace bernilai 1 atau 11, tergantung nilai yang paling aman untuk tanganmu.
 - Dealer mengambil kartu sampai nilainya 17 atau lebih.
 - Nilai di atas 21 berarti bust atau kalah. Nilai yang sama berarti seri.
 - Ketik Q saat giliranmu untuk keluar.
-- Tidak ada taruhan atau uang sungguhan.
+- Tidak ada unsur taruhan atau uang sungguhan.
 
 ## Cara compile dan menjalankan di Windows
 
